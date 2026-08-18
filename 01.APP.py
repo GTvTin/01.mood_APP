@@ -5,7 +5,6 @@ import os
 import json
 from datetime import datetime
 
-from httpx2 import delete
 from openai import OpenAI
 
 # 配置
